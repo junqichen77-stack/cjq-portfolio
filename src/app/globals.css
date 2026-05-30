@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-primary: #EEEEEA;
+  --color-bg-secondary: #F9F9F9;
+  --color-bg-dark: #1C1D20;
+  --color-text-primary: #1C1D20;
+  --color-text-secondary: #888888;
+  --color-text-light: #F9F9F9;
+  --color-text-muted: #AAABA5;
+  --color-accent: #F41111;
+  --color-accent-hover: #CC0000;
+  --color-border-light: #E5E5E0;
+  --color-border-medium: #CCCCC8;
+}
+
+/* ===== 全局基础样式 ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+  line-height: 1.4;
+}
+
+/* ===== 动画关键帧 ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.645, 0.045, 0.355, 1) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.7s cubic-bezier(0.445, 0.05, 0.55, 0.95) both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 1s cubic-bezier(0.645, 0.045, 0.355, 1) both;
+}
+
+.animate-slide-up {
+  animation: slideUp 1s cubic-bezier(0.645, 0.045, 0.355, 1) both;
+}
+
+.animate-breathe {
+  animation: breathe 3.5s linear infinite;
+}
+
+/* ===== 滚动条美化 ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-muted);
+  border-radius: 3px;
+}
+
+/* ===== 选择文字样式 ===== */
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text-light);
+}
