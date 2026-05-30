@@ -37,7 +37,7 @@ export default function Header() {
   }
 
   const navBg = scrolled
-    ? 'bg-[#EEEEEA]/95 backdrop-blur-sm'
+    ? 'bg-bg-primary/95 backdrop-blur-sm'
     : 'bg-transparent';
 
   return (
@@ -117,7 +117,7 @@ export default function Header() {
 
       {/* 移动端菜单 */}
       {menuOpen && (
-        <div className="md:hidden bg-[#EEEEEA]/98 backdrop-blur-sm border-t border-border-light">
+        <div className="md:hidden bg-bg-primary/98 backdrop-blur-sm border-t border-border-light">
           <nav className="flex flex-col px-8 py-4 gap-4">
             {siteConfig.nav.map((item) => {
               const isActive = pathname === item.href;

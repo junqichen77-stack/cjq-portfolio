@@ -1,0 +1,100 @@
+{
+  "description": "CJQ Portfolio 静态资源清单 — 用于添加/替换作品图片和视频",
+  "directories": {
+    "images": "public/images/",
+    "videos": "public/videos/"
+  },
+  "images": {
+    "hero-main.avif": {
+      "usage": "首页 Hero 全屏背景大图",
+      "size": "建议 1920×1080 以上"
+    },
+    "cover-01.avif": {
+      "usage": "封面图（占位项目使用）",
+      "size": "建议 16:10 或 4:3"
+    },
+    "cover-animated.avif": {
+      "usage": "动态封面图（.avif 支持动图）",
+      "size": "建议 16:10 或 4:3"
+    },
+    "wired-detail-01.avif": {
+      "usage": "Wired UK — Hero/详情图 #1",
+      "size": "任意"
+    },
+    "wired-detail-02.avif": {
+      "usage": "Wired UK — 详情图 #2（双列左）",
+      "size": "建议 3:4"
+    },
+    "wired-detail-03.avif": {
+      "usage": "Wired UK — 详情图 #3（双列右）",
+      "size": "建议 3:4"
+    },
+    "wired-detail-04.avif": {
+      "usage": "Wired UK — 详情图 #4（横图）",
+      "size": "建议 16:9"
+    },
+    "wired-detail-05.avif": {
+      "usage": "Wired UK — 详情图 #5（左图右文）",
+      "size": "建议 4:5"
+    },
+    "wired-detail-06.avif": {
+      "usage": "Wired UK — 详情图 #6（居中图）",
+      "size": "任意"
+    },
+    "wired-detail-07.avif": {
+      "usage": "Wired UK — 详情图 #7（横图）",
+      "size": "建议 16:9"
+    },
+    "wired-detail-08.avif": {
+      "usage": "Wired UK — 四宫格 #1（左上）",
+      "size": "建议 1:1"
+    },
+    "wired-detail-09.avif": {
+      "usage": "Wired UK — 四宫格 #2（右上）",
+      "size": "建议 1:1"
+    },
+    "wired-detail-10.avif": {
+      "usage": "Wired UK — 四宫格 #3（左下）",
+      "size": "建议 1:1"
+    },
+    "wired-detail-11.avif": {
+      "usage": "Wired UK — 四宫格 #4（右下）",
+      "size": "建议 1:1"
+    },
+    "wired-detail-12.avif": {
+      "usage": "Wired UK — 底部半圆图",
+      "size": "建议 16:9 以上"
+    },
+    "wired-illustration-01.avif": {
+      "usage": "Wired UK — 额外插图（fallback）",
+      "size": "任意"
+    },
+    "wired-process-01.avif": {
+      "usage": "Wired UK — 过程图 #1（Previous Project 区）",
+      "size": "任意"
+    },
+    "wired-process-02.avif": {
+      "usage": "Wired UK — 过程图 #2",
+      "size": "任意"
+    },
+    "wired-sketch.avif": {
+      "usage": "Wired UK — 过程图 #3",
+      "size": "任意"
+    },
+    "wired-wireframe-01.avif": {
+      "usage": "Wired UK — 过程图 #4",
+      "size": "任意"
+    }
+  },
+  "videos": {
+    "file.mp4": {
+      "usage": "Wired UK — 首页悬浮 + 详情页 Hero 视频",
+      "size": "建议 16:9，MP4 格式"
+    }
+  },
+  "tips": {
+    "add_project": "将新作品图片放入 public/images/，然后编辑 src/data/projects.ts 中的 PROJECTS 数组",
+    "replace_image": "直接替换对应文件，文件名保持不变，无需改代码",
+    "naming": "建议按 {project-slug}-{type}-{num}.avif 命名，例如 my-project-detail-01.avif"
+  }
+}

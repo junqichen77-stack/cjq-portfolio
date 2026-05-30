@@ -53,7 +53,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           {/* 版权 */}
           <p className="text-text-muted text-xs">
-            ALL RIGHTS RESERVED 2024 © CJQ
+            {siteConfig.footer.copyright}
           </p>
 
           {/* 社交图标 */}
